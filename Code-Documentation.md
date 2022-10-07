@@ -4,12 +4,16 @@
 A PDF file object with functions specific to the scrapping of Blackstone's Criminal 2022 - Part D Procedure.
 
 ### 🔸 .pdf_text
-`ProcedurePDF.pdf_text : str`
+```py
+ProcedurePDF.pdf_text : str
+```
 
 The raw text for the entire PDF file.
 
 ### 🔸 .pdf_dict
-`ProcedurePDF.pdf_dict : dict`
+```py
+ProcedurePDF.pdf_dict : dict
+```
 
 A dictionary of the PDF file separated by subsections as the keys.
 
@@ -24,7 +28,9 @@ A dictionary of the PDF file separated by subsections as the keys.
 ```
 
 ### 🔸 .SECTION_MAIN_HEADING
-`ProcedurePDF.SECTION_MAIN_HEADING : str`
+```py
+ProcedurePDF.SECTION_MAIN_HEADING : str
+```
 
 A string constant - "section_heading".
 
