@@ -8,5 +8,5 @@ This wiki page contains the code documentation for all functions used within the
 
 ### Quick Links to class objects
 * [ProcedurePDF](https://github.com/thekhoo/LexisNexis-PDF-Scrapper/wiki/ProcedurePDF)
-* [Topic]()
-* [DocxWriter]()
+* [Topic](https://github.com/thekhoo/LexisNexis-PDF-Scrapper/wiki/Topic)
+* [DocxWriter - WIP]()
