@@ -1,14 +1,13 @@
 ## `class` ProcedurePDF
-## ProcedurePDF(filename:str)
-A PDF file object with functions specific to the scrapping of Blackstone's Criminal 2022 - Part D Procedure.
-
+## ProcedurePDF(filename)
 * **filename : `str`**, *the PDF filename*
 
+A PDF file object with functions specific to the scrapping of Blackstone's Criminal 2022 - Part D Procedure.
 
 ### 🔸 .pdf_text : `str`
 The raw text for the entire PDF file.
 
-### 🔸 ProcedurePDF.pdf_dict : `dict`
+### 🔸 .pdf_dict : `dict`
 A dictionary of the PDF file separated by subsections as the keys.
 
 ```py
@@ -21,19 +20,19 @@ A dictionary of the PDF file separated by subsections as the keys.
 }
 ```
 
-### 🔸 ProcedurePDF.SECTION_MAIN_HEADING : `str`
+### 🔸 .SECTION_MAIN_HEADING : `str`
 A string constant - "section_heading".
 
 
-### 🔸 ProcedurePDF.SECTION_SUB_HEADING : `str`
+### 🔸 .SECTION_SUB_HEADING : `str`
 A string constant - "section_subheading".
 
 
-### 🔸 ProcedurePDF.SECTION_TEXT : `str`
+### 🔸 .SECTION_TEXT : `str`
 A string constant - "section_text".
 
 
-### 💠 ProcedurePDF.getSections(sections:List[int]) : `dict`
+### 🔹 .getSections(sections) : `dict`
 * **sections : `List[int]`**
 *List of subsections in int form.*
 
@@ -52,10 +51,10 @@ Returns a dictionary of the sections that are entered as a list of integers in t
 }
 ```
 
-### 💠 ProcedurePDF._getPDFText() : `str`
+### 🔹 ._getPDFText() : `str`
 Get all the text from the PDF file in a single string.
 
-### 💠 ProcedurePDF._getPDFDict() : `dict`
+### 🔹 ._getPDFDict() : `dict`
 Splits the text by section to create a dictionary with each section as the key to another dictionary holding the main heading, subheading, and text.
 
 ```py
@@ -69,7 +68,7 @@ Splits the text by section to create a dictionary with each section as the key t
 }
 ```
 
-### 💠 ProcedurePDF._getSectionDict(subsection:str,main_heading:str,sub_heading:str,subsection_text:List[str]) : `dict`
+### 🔹 ._getSectionDict(subsection,main_heading,sub_heading,subsection_text) : `dict`
 * **subsection : `str`**
 *The subsection that will be used as a key for the dictionary.*
 
@@ -95,7 +94,7 @@ Creates a dictionary with the data in the required format to be added to the fin
     }
 }
 
-### 💠 ProcedurePDF._formatSectionText(text:str,page_heading:str) : `List[str]`
+### 🔹 ._formatSectionText(text,page_heading) : `List[str]`
 
 * **text : `str`**
 *Raw text for the subsection from the PDF before being cleaned.*
