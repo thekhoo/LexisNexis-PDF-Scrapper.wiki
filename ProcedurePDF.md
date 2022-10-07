@@ -261,9 +261,9 @@ Splits a string of text by the "End of Document" string into a List of strings.
 eod_regex = r"End\sof\sDocument"
 ```
 
-### 🔹 ._splitTextByBlackstone()
+### 🔹 ._splitPageContentByBlackstone()
 ```py
-ProcedurePDF._splitTextByBlackstone(
+ProcedurePDF._splitPageContenttByBlackstone(
      page : str
 
 ) -> List[str]
@@ -272,6 +272,44 @@ ProcedurePDF._splitTextByBlackstone(
 Splits a string of text by the "Blackstone's Criminal Practice 2022" string into a List of strings.
 
 ```py
-# The regex used to identify "End of Document".
-eod_regex = r"End\sof\sDocument"
+# The regex used to identify "Blackstone's Criminal Practice 2022".
+title_regex = r"\nBlackstone's\sCriminal\sPractice\s2022"
+```
+
+### 🔹 ._removePageHeadingInText()
+```py
+ProcedurePDF._removePageHeadingInText(
+     text : str,
+     heading : str
+
+) -> str
+```
+
+Removes any occurrences of the page heading followed by a newline character within the text. 
+
+> For documents *(Sections between the phrase "End of Document")* that are longer than one page, the page heading is repeated at the top of the page. When scraping the PDF file, this will end up in the section text and has to be removed using this function.
+
+### 🔹 ._removeNewLine()
+```py
+ProcedurePDF._removeNewLine(
+     text : str
+
+) -> List[str]
+```
+
+Identifies newline characters that are appropriately placed and removes all other newline characters '\n'. 
+
+> **Why this is required:** The issue with scraping the text is that the newline characters in the original PDF do not match up with the newline characters that should be implemented in the word document due to the difference in formatting. This results in choppy text. 
+
+> **How it works:** Using regex pattern matching, the newline characters that are preceded by a period (.), a dash (-), a colon (:), a semicolon (;), the phrase "or", and the phrase "and" will be kept as these are likely to be the end of bullet points or paragraphs. The rest of the newline characters are removed. 
+
+The string will be separated by these 'correct' newline characters into an array. Two arrays will be generated using `re.findall()` and `re.split()`. This will be the `delimiter_arr` and `text_arr` respectively.
+
+The text within the `text_arr` array will have its newline characters removed. Due to how the `docx` module works, the array of 'correct' newline characters in `delimiter_arr` will also have the '\n' part removed.
+
+The `text_arr` and `delimiter_arr` are then zipped and appended together into one List of strings where each item within that list will be a paragraph or bullet points on its own. The function `.add_paragraph()` within the `docx` module will be used to add a linebreak between each item within this array.
+
+```py
+# The regex used to identify newline characters that should be kept in place.
+linespace_regex = r'[\.;:—]\n|or\n|and\n'
 ```
