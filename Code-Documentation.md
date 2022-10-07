@@ -1,5 +1,4 @@
-## `class` ProcedurePDF
-## ProcedurePDF(filename)
+## `class` ProcedurePDF(filename)
 * **filename : `str`**, *the PDF filename*
 
 A PDF file object with functions specific to the scrapping of Blackstone's Criminal 2022 - Part D Procedure.
