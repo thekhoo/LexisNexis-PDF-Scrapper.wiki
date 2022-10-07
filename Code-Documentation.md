@@ -4,7 +4,8 @@
 
 A PDF file object with functions specific to the scrapping of Blackstone's Criminal 2022 - Part D Procedure.
 
-### 🔸 .pdf_text : `str`
+### 🔸 .pdf_text
+`ProcedurePDF.pdf_text : str`
 The raw text for the entire PDF file.
 
 ### 🔸 .pdf_dict : `dict`
