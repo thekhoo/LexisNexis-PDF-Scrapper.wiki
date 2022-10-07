@@ -1,7 +1,9 @@
 ## `class` ProcedurePDF(filename)
 * **filename : `str`**, *the PDF filename*
 
-A PDF file object with functions specific to the scrapping of Blackstone's Criminal 2022 - Part D Procedure.
+A PDF file object with functions specific to the scrapping of Blackstone's Criminal Practice 2022 - Part D Procedure.
+
+> **Update:** The program seems to work for Sections D, E, F and R for Blackstone's Criminal Practice 2022. Other sections have not been tested.
 
 ### 🔸 .pdf_text
 ```py
