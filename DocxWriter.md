@@ -1,3 +1,7 @@
 ## `class` DocxWriter
 
-This class
+This class handles:
+* Creation of `ProcedurePDF` Objects
+* Creation of `Topic` Objects
+* Writing the data into a Word document (.docx)
+
