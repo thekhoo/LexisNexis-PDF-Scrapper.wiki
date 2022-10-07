@@ -7,6 +7,6 @@ This wiki page contains the code documentation for all functions used within the
 * All functions that start with an underscore (_) are private and only used within the class itself.
 
 ### Quick Links to class objects
-* [ProcedurePDF]()
+* [ProcedurePDF](https://github.com/thekhoo/LexisNexis-PDF-Scrapper/wiki/ProcedurePDF)
 * [Topic]()
 * [DocxWriter]()
