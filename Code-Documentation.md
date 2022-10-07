@@ -5,10 +5,10 @@ A PDF file object with functions specific to the scrapping of Blackstone's Crimi
 * **filename : `str`**, *the PDF filename*
 
 
-### 💠 ProcedurePDF.pdf_text : `str`
+### 🔸 .pdf_text : `str`
 The raw text for the entire PDF file.
 
-### 💠 ProcedurePDF.pdf_dict : `dict`
+### 🔸 ProcedurePDF.pdf_dict : `dict`
 A dictionary of the PDF file separated by subsections as the keys.
 
 ```py
@@ -21,15 +21,15 @@ A dictionary of the PDF file separated by subsections as the keys.
 }
 ```
 
-### 💠 ProcedurePDF.SECTION_MAIN_HEADING : `str`
+### 🔸 ProcedurePDF.SECTION_MAIN_HEADING : `str`
 A string constant - "section_heading".
 
 
-### 💠 ProcedurePDF.SECTION_SUB_HEADING : `str`
+### 🔸 ProcedurePDF.SECTION_SUB_HEADING : `str`
 A string constant - "section_subheading".
 
 
-### 💠 ProcedurePDF.SECTION_TEXT : `str`
+### 🔸 ProcedurePDF.SECTION_TEXT : `str`
 A string constant - "section_text".
 
 
