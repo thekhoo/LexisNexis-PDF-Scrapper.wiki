@@ -42,7 +42,7 @@ A string constant - "section_subheading".
 A string constant - "section_text".
 
 
-### 🔹 .getSections(sections)
+### 🔹 .getSections()
 `ProcedurePDF.getSections(sections:List[int) : dict`
 * **sections : `List[int]`**
 *List of subsections in int form.*
@@ -62,10 +62,12 @@ Returns a dictionary of the sections that are entered as a list of integers in t
 }
 ```
 
-### 🔹 ._getPDFText() : `str`
+### 🔹 ._getPDFText()
+`ProcedurePDF._getPDFText() : str`
 Get all the text from the PDF file in a single string.
 
-### 🔹 ._getPDFDict() : `dict`
+### 🔹 ._getPDFDict()
+`ProcedurePDF._getPDFDict() : dict`
 Splits the text by section to create a dictionary with each section as the key to another dictionary holding the main heading, subheading, and text.
 
 ```py
@@ -79,7 +81,8 @@ Splits the text by section to create a dictionary with each section as the key t
 }
 ```
 
-### 🔹 ._getSectionDict(subsection,main_heading,sub_heading,subsection_text) : `dict`
+### 🔹 ._getSectionDict()
+`ProcedurePDF._getSectionDict(subsection:str,main_heading:str,sub_heading:str,subsection_text:List[str]) : dict`
 * **subsection : `str`**
 *The subsection that will be used as a key for the dictionary.*
 
@@ -104,8 +107,10 @@ Creates a dictionary with the data in the required format to be added to the fin
         "section_text": [List[int]]
     }
 }
+```
 
-### 🔹 ._formatSectionText(text,page_heading) : `List[str]`
+### 🔹 ._formatSectionText()
+`ProcedurePDF._formatSectionText(text,page_heading) : List[str]`
 
 * **text : `str`**
 *Raw text for the subsection from the PDF before being cleaned.*
